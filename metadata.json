@@ -1,0 +1,5 @@
+{
+  "name": "Construction Handbook AI Chatbot",
+  "description": "An intelligent chatbot that answers questions based on the 'Construction Hand Book for Site Engineers'. Users can ask about materials, procedures, safety, and formulas contained within the document.",
+  "requestFramePermissions": []
+}
